@@ -1,0 +1,12 @@
+torch
+torchvision
+numpy
+pandas
+matplotlib
+opencv-python
+Pillow
+requests
+beautifulsoup4
+scikit-learn
+scikit-image
+jupyter
